@@ -1,0 +1,2 @@
+billId,meterNo,customerName,tariff,periodStart,periodEnd,prevReading,currentReading,units,energyCharge,fixedCharge,taxAmount,total,issueDate,dueDate,paid
+UUID1,MTR001,John Doe,RESIDENTIAL,2025-07-01,2025-07-31,1200,1260,60,180.00,75.00,12.75,267.75,2025-08-01,2025-08-16,false
